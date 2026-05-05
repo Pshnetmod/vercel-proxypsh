@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "http://video01.vpn1p.vpnssh.dpdns.org/$1"
+    }
+  ]
+}
